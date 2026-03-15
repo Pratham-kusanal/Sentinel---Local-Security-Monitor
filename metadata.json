@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel - Local Security Monitor",
+  "description": "A local system security monitoring and vulnerability detection tool for security engineering interns.",
+  "requestFramePermissions": []
+}
